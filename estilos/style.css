@@ -33,6 +33,9 @@ header {
   display: flex;
   justify-content: flex-end;
   align-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;/*comando que representa camadas para o cabeçalho ficar por cima do video e de tudo. */
 }
 nav#menu ul {
   list-style: none;
